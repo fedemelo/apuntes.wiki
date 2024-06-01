@@ -113,7 +113,6 @@ This section provides an overview of the custom LaTeX commands available in this
 | `\proy`  | Projection           | Projection of a vector.                             |
 | `\adj`   | Adjugate matrix      | Adjugate of a matrix.                               |
 | `\im`    | Image                | Image of a linear transformation.                   |
-| `\gen`   | Generado (span)      | Span of a set of vectors.                           |
 | `\lcm`   | Least common multiple| Least common multiple of two numbers.               |
 
 ### Custom Environments
