@@ -2,17 +2,17 @@ This section provides an overview of the custom LaTeX commands available in this
 
 ### Sets (ISO 80000-2:2019, §6)
 
-| Macro   | Expansion             | Description                                 |
-|---------|-----------------------|---------------------------------------------|
-| `\set`  | Set                   | Set notation (2-6.3). Defined to follow ISO standards. |
-| `\abs`  | Absolute value        | Cardinality of a set (2-6.5). Used for absolute values. |
+| Macro   | Expansion             | Description                                 | Notes |
+|---------|-----------------------|---------------------------------------------| ----- |
+| `\set`  | Set                   | Set notation (2-6.3). Defined to follow ISO standards. | Defined by default in KaTeX. | 
+| `\abs`  | Absolute value        | Cardinality of a set (2-6.5). Used for absolute values. | Defined by default in KaTeX. |
 
 ### Miscellaneous Symbols (ISO 80000-2:2019, §8)
 
-| Macro      | Expansion               | Description                                                   |
-|------------|-------------------------|---------------------------------------------------------------|
-| `\colonhyphen` | Colon-equals          | Redefines `\coloneq` symbol to be used as `\colonhyphen`.      |
-| `\coloneqq` | Colon equals definition | Equal by definition (2-8.3).                                   |
+| Macro      | Expansion               | Description                                                   | Notes |
+|------------|-------------------------|---------------------------------------------------------------| ----- |
+| `\colonhyphen` | Colon-equals          | Redefines `\coloneq` symbol to be used as `\colonhyphen`. | This macro is rarely used, if ever. It is only defined to avoid the use of both `\coloneq` and `\coloneqq` in the code, as that may be confusing. |
+| `\coloneqq` | Colon equals definition | Equal by definition (2-8.3). | Defined by default in KaTeX. |
 
 ### Operations (ISO 80000-2:2019, §10)
 
@@ -120,5 +120,5 @@ This section provides an overview of the custom LaTeX commands available in this
 
 | Environment | Description                           |
 |-------------|---------------------------------------|
-| `apmatrix`  | Augmented parenthesis matrix          |
-| `abmatrix`  | Augmented bracket matrix              |
+| `apmatrix`  | Augmented parenthesis matrix.         |
+| `abmatrix`  | Augmented bracket matrix.             |
