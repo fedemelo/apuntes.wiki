@@ -1,1 +1,1 @@
-Welcome to the apuntes wiki!
+This is the Wiki for the apuntes repo.
