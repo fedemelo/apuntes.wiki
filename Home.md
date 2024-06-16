@@ -20,8 +20,4 @@ Bienvenido a la wiki de Apuntes. Está dividida en dos partes:
 
 ## Documentación sobre los apuntes
 
-- [Descripción del Proyecto](https://github.com/fedemelo/apuntes/wiki/Descripción-del-Proyecto)
-- [Guía de Estilo](https://github.com/fedemelo/apuntes/wiki/Guía-de-Estilo)
-- [Formato de los Apuntes](https://github.com/fedemelo/apuntes/wiki/Formato-de-los-Apuntes)
-- [Añadir Nuevos Apuntes](https://github.com/fedemelo/apuntes/wiki/Añadir-Nuevos-Apuntes)
-- [Contribuir](https://github.com/fedemelo/apuntes/wiki/Contribuir)
+- [Uso de LaTeX en mis apuntes](https://github.com/fedemelo/apuntes/wiki/Uso-de-LaTeX-en-mis-apuntes)
