@@ -12,11 +12,10 @@ Bienvenido a la wiki de Apuntes. Está dividida en dos partes:
 
 ## Technical Documentation
 
-- [Project Overview](https://github.com/fedemelo/apuntes/wiki/Project-Overview)
+- [Custom LaTeX Commands](https://github.com/fedemelo/apuntes/wiki/Custom-LaTeX-Commands)
 - [Tech Stack](https://github.com/fedemelo/apuntes/wiki/Tech-Stack)
 - [Setup Instructions](https://github.com/fedemelo/apuntes/wiki/Setup-Instructions)
 - [Deployment Guide](https://github.com/fedemelo/apuntes/wiki/Deployment-Guide)
-- [Contributing](https://github.com/fedemelo/apuntes/wiki/Contributing)
 
 ## Documentación sobre los apuntes
 
