@@ -1,3 +1,7 @@
+Old link: link1.com
+
+New link!!
+
 This section provides an overview of the custom LaTeX commands I defined for this project. These commands have been defined to comply with the standards from the International Organization for Standardization (ISO). If no command is defined for a specific symbol, the native LaTeX command suffices to comply with the standards. The commands are organized by the sections of the ISO 80000-2:2019 standard.
 
 ## Defined commands
@@ -8,7 +12,7 @@ This section provides an overview of the custom LaTeX commands I defined for thi
 | Macro  | Expansion      | Description                                             | Notes                        |
 | ------ | -------------- | ------------------------------------------------------- | ---------------------------- |
 | `\set` | Set            | Set notation (2-6.3).                                   | Defined by default in KaTeX. |
-| `\abs` | Absolute value | Cardinality of a set (2-6.5). Used for absolute values. | Defined by default in KaTeX. |
+| `\abs` | Absolute value | Cardinality of a set (2-6.5). Used for absolute values. |                              |
 
 ### Miscellaneous Symbols 
 (ISO 80000-2:2019, §8)
@@ -52,7 +56,7 @@ This section provides an overview of the custom LaTeX commands I defined for thi
 | `\nparder`  | Nth partial derivative              | Nth partial derivative.              |
 | `\tnparder` | Textstyle nth partial derivative    | Textstyle nth partial derivative.    |
 | `\dnparder` | Displaystyle nth partial derivative | Displaystyle nth partial derivative. |
-| `\d`        | Total differential                  | Total differential (2-12.22).        |
+| `\du`       | Total differential                  | Total differential (2-12.22).        |
 | `\indint`   | Indefinite integral                 | Indefinite integral (2-12.24).       |
 | `\defint`   | Definite integral                   | Definite integral (2-12.25).         |
 
@@ -86,7 +90,7 @@ This section provides an overview of the custom LaTeX commands I defined for thi
 
 | Macro  | Expansion      | Description                                  |
 | ------ | -------------- | -------------------------------------------- |
-| `\i`  | Imaginary unit | Imaginary unit (2-15.1).                     |
+| `\iu`  | Imaginary unit | Imaginary unit (2-15.1).                     |
 | `\Rep` | Real part      | Real part of a complex number (2-15.2).      |
 | `\Imp` | Imaginary part | Imaginary part of a complex number (2-15.3). |
 
@@ -138,3 +142,6 @@ This section provides an overview of the custom LaTeX commands I defined for thi
 | ----------- | ----------------------------- |
 | `apmatrix`  | Augmented parenthesis matrix. |
 | `abmatrix`  | Augmented bracket matrix.     |
+
+
+Latest commit adding a link: test.
