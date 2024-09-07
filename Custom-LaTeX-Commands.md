@@ -1,7 +1,3 @@
-Old link: link1.com
-
-New link!!
-
 This section provides an overview of the custom LaTeX commands I defined for this project. These commands have been defined to comply with the standards from the International Organization for Standardization (ISO). If no command is defined for a specific symbol, the native LaTeX command suffices to comply with the standards. The commands are organized by the sections of the ISO 80000-2:2019 standard.
 
 ## Defined commands
@@ -142,6 +138,3 @@ This section provides an overview of the custom LaTeX commands I defined for thi
 | ----------- | ----------------------------- |
 | `apmatrix`  | Augmented parenthesis matrix. |
 | `abmatrix`  | Augmented bracket matrix.     |
-
-
-Latest commit adding a link: test.
